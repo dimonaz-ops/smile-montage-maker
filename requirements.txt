@@ -1,0 +1,8 @@
+opencv-python>=4.8
+numpy>=1.24
+deepface>=0.0.90
+tf-keras            # required by DeepFace on TensorFlow >= 2.16
+moviepy==1.0.3
+imageio-ffmpeg>=0.4.9
+tqdm>=4.66
+librosa>=0.10      # optional: only needed for --beat-sync

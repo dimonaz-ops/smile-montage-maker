@@ -1,0 +1,27 @@
+# Footage, audio and outputs (large, private, or copyrighted)
+clips/
+sample/
+song/
+out*/
+montage_out/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mp3
+*.wav
+*.m4a
+*.xml
+scan_cache/
+
+# Packaged builds
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local tool settings
+.claude/
